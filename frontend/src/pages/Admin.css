@@ -1,0 +1,25 @@
+.admin-container {
+  padding: 20px;
+  font-family: Arial;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+select {
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.list {
+  max-height: 300px;
+  overflow-y: auto;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+}
